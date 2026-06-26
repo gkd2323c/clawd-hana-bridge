@@ -1,0 +1,12 @@
+{
+  "id": "clawd-hana-bridge",
+  "name": "Clawd on Desk Bridge",
+  "version": "0.1.0",
+  "description": "Forward Hanako session lifecycle events to Clawd on Desk desktop pet.",
+  "author": "gkd2323c",
+  "license": "MIT",
+  "trust": "full-access",
+  "capabilities": {
+    "session": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "clawd-hana-bridge",
+  "version": "0.1.0",
+  "description": "Bridge Hanako session events to Clawd on Desk desktop pet",
+  "author": "gkd2323c",
+  "license": "MIT",
+  "keywords": ["hana", "clawd", "desktop-pet", "agent"],
+  "main": "index.js",
+  "files": ["index.js", "manifest.json", "README.md"]
+}
